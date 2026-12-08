@@ -56,8 +56,8 @@ const CLIENT_CONFIG = {
   mapsDirectionUrl:
     "https://www.google.com/maps/search/?api=1&query=Shri+Aai+Travels+Basant+Avenue+24+Narayan+Bagh+Indore+Madhya+Pradesh+452007",
   // 8 Quick Actions (Kisi bhi link ko khali "" rakhne par uska button apne aap hide ho jayega)
-  instagramUrl: "",
-  facebookUrl: "",
+  instagramUrl: "https://www.instagram.com/shriaaitravels?jplx=eTBmNWM1Ym5hemR2",
+  facebookUrl: "https://www.facebook.com/share/1JhiThPsnC/",
   websiteUrl: "",
   googlePageUrl:
     "https://www.google.com/maps/place/?q=place_id:ChIJ7UEhGgz9YjkRcw2n3TOJsxs",
